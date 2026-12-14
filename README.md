@@ -3,7 +3,7 @@
 
 <img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 35>&nbsp;***About Me***
 <img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%">
-👨‍💻 I'm a Full Stack Developer <br>
+👨‍💻 I'm a Senior Full Stack Developer <br>
 🧠 Experienced in: NEXT.js, MERN, Nest.js, Typescript, JavaScript, React, Node.js, Express, MongoDB, MySQL, Postgres<br>
 📚 Education: BS in Information Technology from Cavite State University <br>
 🔐 Specializing in: Building performant, scalable, SEO-friendly, and secure web applications<br>
